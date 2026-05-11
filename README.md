@@ -32,7 +32,7 @@ shows output of each command separately and allows to interact with processes
 - [Installation](#installation)
   - [Download binary (Linux, Macos, Windows)](#download-binary-linux-macos-windows)
   - [npm (Linux, Macos, Windows)](#npm-linux-macos-windows)
-  - [homebrew (Macos)](#homebrew-macos)
+  - [homebrew (Macos, Linux)](#homebrew-macos-linux)
   - [cargo (All platforms)](#cargo-all-platforms)
   - [scoop (Windows)](#scoop-windows)
   - [AUR (Arch Linux)](#aur-arch-linux)
