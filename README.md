@@ -276,7 +276,7 @@ You can specify a `Procfile` to load procs from:
 ```sh
 mprocs --procfile ./Procfile.dev
 
-# default: Profile
+# default: Procfile
 mprocs --procfile
 
 # autostart all processes
